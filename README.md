@@ -1,3 +1,22 @@
+# Cosmos — Repository Archive
+
+Historical archive preserving `Cosmos` alongside the community forks maintained during the Gopro336 era.
+
+> **Note:** The default `main` branch contains a clean single-commit snapshot of **`v2`** (`4wl/cosmos`), representing the latest fork state preserved from the Gopro336 era. While the official **`fork-base`** (`momentumdevelopment/cosmos`) continued receiving updates later on and holds newer upstream commits, the intermediate forks (`v1` and `v2`) are archived here to preserve the exact progression and snapshots that served as active updates during that period. All branches preserve their full, unaltered commit histories.
+
+---
+
+## Repository Timeline
+
+* **Base — [`fork-base`](../../tree/fork-base)** · *Official Upstream Base (`momentumdevelopment` — Newer Upstream State)*
+  │ Official upstream repository from which the forks originated (contains newer commits upstream beyond the Gopro336-era forks).
+  │
+* **Version 1 — [`v1`](../../tree/v1)** · *Revision 01 (`HausemasterIssue`)*
+  │ Earliest preserved community fork from that period.
+  │
+* **Version 2 — [`v2`](../../tree/v2)** · *Revision 02 (`4wl` — Current `main`)*
+  Latest preserved community fork from the Gopro336 era, mirrored as the clean snapshot on `main`.
+
 ![minecraft](https://img.shields.io/badge/Minecraft-1.12.2-blue.svg)
 ![GitHub All Releases](https://img.shields.io/badge/Downloads-20k-purple)
 ![minecraft](https://img.shields.io/badge/Key--bind-Right--shift-brightgreen)
